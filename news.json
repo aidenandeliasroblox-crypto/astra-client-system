@@ -7,24 +7,10 @@
     "url": ""
   },
   {
-    "title": "New Profile tab",
-    "body": "See your playtime, past skins and capes, and find skins and resource packs in Explore.",
-    "date": "2026-11-28",
-    "image": "news/profile.png",
-    "url": ""
-  },
-  {
     "title": "Welcome to Astra Client",
     "body": "Fast launcher, friends, profiles and the Astra mod.",
     "date": "2026-11-18",
     "image": "news/welcome.png",
     "url": "https://github.com/aidenandeliasroblox-crypto/astra-client-Offical"
-  },
-  {
-    "title": "AstraGuard for servers",
-    "body": "Our Paper anticheat is out. See the repo for the download.",
-    "date": "2026-11-18",
-    "image": "news/guard.png",
-    "url": ""
   }
 ]
